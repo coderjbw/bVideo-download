@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/vendor/
+.DS_Store
+*.log
+*.zip
+.vite/
+tsconfig.tsbuildinfo

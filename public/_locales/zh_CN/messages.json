@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "B站视频下载助手",
+    "description": "扩展显示名"
+  },
+  "extDesc": {
+    "message": "在 B 站页面一键下载视频",
+    "description": "扩展描述"
+  }
+}

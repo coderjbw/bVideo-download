@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Bilibili Video Downloader",
+    "description": "Extension display name"
+  },
+  "extDesc": {
+    "message": "Download videos from Bilibili",
+    "description": "Extension description"
+  }
+}
